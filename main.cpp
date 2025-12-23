@@ -70,10 +70,8 @@ int main() {
     out << "\nRasti URL adresai:\n";
     for (const auto& url : urls) {
         out << url << "\n";
+    }
 
-    file.close();
+    in.close();
     out.close();
-
-    
-}
 }

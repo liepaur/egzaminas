@@ -1,0 +1,807 @@
+Žodžiai, pasikartoję daugiau nei vieną kartą:
+a: 105 kartus, eilutėse: 40 42 51 57 59 61 66 68 79 81 85 88 91 93 95 99 101 106 110 113 115 117 119 129 133 146 150 152 154 156 166 170 172 180 183 187 189 191 210 216 217 225 362 367 412 414 432 437 440 443 453 498 548 550 579 585 607 608 623 624 628 645 653 709 
+about: 5 kartus, eilutėse: 21 40 44 93 635 
+above: 4 kartus, eilutėse: 160 169 554 
+across: 3 kartus, eilutėse: 68 432 453 
+active: 2 kartus, eilutėse: 115 450 
+additional: 3 kartus, eilutėse: 93 103 709 
+adidas: 7 kartus, eilutėse: 217 222 223 489 490 491 
+advance: 4 kartus, eilutėse: 81 154 187 212 
+advanced: 2 kartus, eilutėse: 412 493 
+advantage: 2 kartus, eilutėse: 624 642 
+aet: 10 kartus, eilutėse: 230 243 275 290 302 310 327 333 338 348 
+afc: 3 kartus, eilutėse: 59 202 417 
+africa: 19 kartus, eilutėse: 81 85 86 106 144 183 189 205 212 332 412 414 528 585 599 644 
+african: 4 kartus, eilutėse: 91 93 183 586 
+after: 21 kartus, eilutėse: 53 72 76 79 81 127 129 160 169 187 189 210 223 230 231 443 496 592 598 643 
+again: 5 kartus, eilutėse: 66 79 210 548 629 
+against: 8 kartus, eilutėse: 79 99 154 170 210 437 601 
+albert: 2 kartus, eilutėse: 508 513 
+all: 23 kartus, eilutėse: 74 86 93 135 154 158 159 191 212 217 367 414 435 437 441 443 500 635 678 
+allegations: 2 kartus, eilutėse: 99 101 
+allowed: 2 kartus, eilutėse: 61 113 
+allowing: 2 kartus, eilutėse: 86 189 
+allstar: 4 kartus, eilutėse: 435 500 652 683 
+alltime: 2 kartus, eilutėse: 437 679 
+almost: 2 kartus, eilutėse: 146 217 
+along: 2 kartus, eilutėse: 86 115 
+also: 18 kartus, eilutėse: 61 79 117 137 146 187 209 212 223 228 369 374 409 430 435 532 
+although: 2 kartus, eilutėse: 117 441 
+amateur: 5 kartus, eilutėse: 57 59 72 
+america: 19 kartus, eilutėse: 68 81 86 144 181 183 189 198 200 412 414 601 
+american: 8 kartus, eilutėse: 74 81 86 91 181 412 
+americas: 2 kartus, eilutėse: 183 414 
+among: 8 kartus, eilutėse: 21 38 154 156 161 162 163 445 
+an: 18 kartus, eilutėse: 38 53 57 59 65 93 103 111 113 115 135 174 187 223 500 551 624 
+and: 218 kartus, eilutėse: 38 42 44 46 51 53 57 59 61 66 68 72 74 79 81 83 86 91 93 99 101 106 111 113 115 117 119 126 127 129 131 135 144 146 152 154 156 164 168 170 172 181 183 187 189 191 200 201 210 212 214 216 217 219 225 362 367 369 374 406 412 414 427 428 430 434 435 441 443 445 484 499 537 547 548 551 552 553 561 577 593 618 623 624 625 629 642 653 663 709 
+announced: 6 kartus, eilutėse: 99 103 135 187 441 
+antonio: 2 kartus, eilutėse: 435 517 
+any: 4 kartus, eilutėse: 101 152 169 189 
+appearances: 4 kartus, eilutėse: 374 429 435 667 
+appeared: 3 kartus, eilutėse: 430 445 
+apply: 2 kartus, eilutėse: 189 709 
+applying: 2 kartus, eilutėse: 160 169 
+approved: 2 kartus, eilutėse: 172 
+april: 16 kartus, eilutėse: 550 561 563 571 573 575 583 631 632 633 646 651 670 
+arabia: 2 kartus, eilutėse: 203 359 
+archived: 116 kartus, eilutėse: 553 555 556 557 558 559 561 562 563 564 565 566 567 568 569 570 571 572 573 574 575 576 577 579 583 584 585 586 587 588 589 590 591 592 593 594 595 596 597 598 599 600 601 602 603 604 605 606 607 608 609 610 611 612 613 614 615 616 617 618 619 620 621 622 623 624 626 627 628 629 631 632 633 634 635 636 637 638 640 642 643 645 646 647 648 649 650 651 652 653 654 655 656 657 658 664 665 666 667 668 669 670 671 672 673 674 675 676 677 678 679 680 681 682 683 
+are: 30 kartus, eilutėse: 38 42 106 133 137 144 146 150 152 154 156 187 361 367 369 414 435 443 450 484 486 496 500 604 663 
+argentina: 37 kartus, eilutėse: 30 35 38 42 72 181 183 198 210 237 289 290 300 306 339 348 364 381 414 459 465 474 502 517 519 529 531 550 624 
+argentinas: 2 kartus, eilutėse: 432 435 
+arrested: 3 kartus, eilutėse: 103 597 
+arrests: 3 kartus, eilutėse: 99 592 598 
+article: 14 kartus, eilutėse: 11 18 21 49 98 122 141 143 177 428 429 448 483 
+as: 63 kartus, eilutėse: 42 44 51 53 57 59 61 66 68 79 106 115 117 119 127 129 146 160 166 181 186 187 189 210 212 217 223 367 369 440 443 490 491 492 495 498 500 548 636 666 675 676 679 
+asia: 11 kartus, eilutėse: 81 86 106 144 183 203 412 414 548 633 
+asian: 6 kartus, eilutėse: 91 93 146 411 548 602 
+assets: 2 kartus, eilutėse: 613 649 
+associated: 2 kartus, eilutėse: 59 596 
+association: 38 kartus, eilutėse: 21 38 44 57 187 533 545 559 560 564 568 572 574 583 603 605 606 610 612 613 620 621 622 623 626 638 649 656 657 658 664 697 699 701 707 
+associations: 6 kartus, eilutėse: 68 79 91 93 106 564 
+at: 48 kartus, eilutėse: 38 40 51 57 61 66 72 79 85 91 93 99 106 113 115 131 135 137 146 152 154 181 187 222 223 367 437 484 488 492 573 586 588 594 597 604 609 666 668 679 689 690 706 708 
+auckland: 2 kartus, eilutėse: 59 
+audience: 2 kartus, eilutėse: 551 553 
+august: 5 kartus, eilutėse: 563 653 670 682 
+austria: 6 kartus, eilutėse: 81 246 262 392 623 624 
+authorities: 2 kartus, eilutėse: 101 
+available: 2 kartus, eilutėse: 141 709 
+avoid: 2 kartus, eilutėse: 183 189 
+award: 6 kartus, eilutėse: 491 492 494 499 501 
+awarded: 27 kartus, eilutėse: 51 119 124 126 127 133 135 137 144 146 154 187 441 489 490 491 492 493 495 497 502 
+awards: 7 kartus, eilutėse: 482 483 484 486 496 538 681 
+backs: 2 kartus, eilutėse: 557 599 
+badge: 3 kartus, eilutėse: 137 367 617 
+ball: 5 kartus, eilutėse: 223 488 489 501 
+balls: 2 kartus, eilutėse: 222 223 
+base: 2 kartus, eilutėse: 131 
+based: 4 kartus, eilutėse: 93 144 152 
+bbc: 19 kartus, eilutėse: 562 577 592 594 595 598 599 615 631 632 634 635 640 641 643 644 669 670 
+be: 21 kartus, eilutėse: 44 46 59 91 115 135 141 160 169 172 191 217 435 441 628 652 
+beach: 3 kartus, eilutėse: 117 542 
+became: 6 kartus, eilutėse: 57 72 183 223 411 414 
+because: 3 kartus, eilutėse: 93 99 181 
+beckenbauer: 6 kartus, eilutėse: 435 441 443 514 674 
+become: 2 kartus, eilutėse: 223 225 
+been: 23 kartus, eilutėse: 38 42 53 79 99 103 113 117 127 141 144 152 154 187 191 212 223 412 414 441 623 624 
+before: 8 kartus, eilutėse: 63 68 78 115 119 135 146 154 
+being: 7 kartus, eilutėse: 46 101 186 210 217 435 623 
+belgium: 10 kartus, eilutėse: 61 68 72 303 345 394 519 522 525 530 
+best: 12 kartus, eilutėse: 93 212 372 408 488 489 491 492 493 497 500 
+between: 20 kartus, eilutėse: 51 53 59 81 93 135 146 156 181 183 189 362 441 499 
+bevan: 2 kartus, eilutėse: 643 644 
+beyond: 2 kartus, eilutėse: 189 212 
+bid: 5 kartus, eilutėse: 187 189 636 637 640 
+bidding: 6 kartus, eilutėse: 101 119 187 189 595 
+biennial: 6 kartus, eilutėse: 105 106 599 600 601 602 
+billion: 10 kartus, eilutėse: 44 217 219 551 552 555 648 
+blatter: 9 kartus, eilutėse: 91 99 101 585 586 596 
+blazer: 2 kartus, eilutėse: 101 593 
+body: 4 kartus, eilutėse: 38 57 131 219 
+boot: 3 kartus, eilutėse: 490 501 
+both: 7 kartus, eilutėse: 74 86 101 119 181 443 
+bottom: 2 kartus, eilutėse: 131 362 
+boycotted: 3 kartus, eilutėse: 74 79 181 
+brazil: 65 kartus, eilutėse: 31 42 74 78 79 146 183 189 198 210 250 254 256 265 270 280 288 292 310 317 322 337 341 362 369 378 414 437 445 456 461 472 504 505 507 509 510 518 519 521 522 523 525 526 529 576 634 635 639 664 672 679 680 
+brazilians: 2 kartus, eilutėse: 663 673 
+brazils: 6 kartus, eilutėse: 127 435 437 441 443 668 
+bribery: 3 kartus, eilutėse: 99 101 103 
+bribes: 2 kartus, eilutėse: 99 593 
+britain: 2 kartus, eilutėse: 56 57 
+british: 3 kartus, eilutėse: 51 79 557 
+broadcasting: 3 kartus, eilutėse: 99 214 591 
+bulgaria: 3 kartus, eilutėse: 314 400 522 
+but: 10 kartus, eilutėse: 59 68 72 93 106 111 127 146 210 628 
+by: 60 kartus, eilutėse: 38 42 46 57 61 72 81 93 99 103 106 115 126 127 131 144 150 156 164 169 170 172 181 183 187 191 193 217 222 223 225 367 408 409 412 414 416 494 496 498 500 620 624 652 709 712 
+byline: 2 kartus, eilutėse: 590 598 
+caf: 2 kartus, eilutėse: 204 417 
+called: 2 kartus, eilutėse: 38 79 
+can: 3 kartus, eilutėse: 146 189 584 
+canada: 8 kartus, eilutėse: 46 191 201 353 596 609 640 
+captain: 2 kartus, eilutėse: 443 
+card: 6 kartus, eilutėse: 165 166 167 168 
+cards: 2 kartus, eilutėse: 164 225 
+caribbean: 5 kartus, eilutėse: 91 144 201 412 584 
+case: 5 kartus, eilutėse: 97 98 99 156 187 
+cbc: 6 kartus, eilutėse: 571 596 609 624 676 
+celebrate: 2 kartus, eilutėse: 66 186 
+central: 3 kartus, eilutėse: 144 200 412 
+challenge: 2 kartus, eilutėse: 51 646 
+champions: 14 kartus, eilutėse: 30 35 38 66 79 137 146 210 234 617 676 
+championship: 6 kartus, eilutėse: 51 59 61 66 557 
+championships: 7 kartus, eilutėse: 31 61 115 367 697 705 707 
+charges: 4 kartus, eilutėse: 99 592 598 
+chile: 8 kartus, eilutėse: 198 212 269 272 396 508 513 
+china: 2 kartus, eilutėse: 111 604 
+chosen: 5 kartus, eilutėse: 186 187 189 191 500 
+chris: 2 kartus, eilutėse: 643 644 
+club: 10 kartus, eilutėse: 21 59 115 117 541 607 608 
+clubs: 2 kartus, eilutėse: 59 
+cnn: 5 kartus, eilutėse: 579 586 591 633 666 
+coach: 6 kartus, eilutėse: 443 673 677 
+coaches: 2 kartus, eilutėse: 135 443 
+cocacola: 2 kartus, eilutėse: 216 217 
+colombia: 2 kartus, eilutėse: 529 
+combinations: 2 kartus, eilutėse: 156 
+combined: 2 kartus, eilutėse: 158 159 
+commercially: 2 kartus, eilutėse: 495 497 
+committee: 2 kartus, eilutėse: 51 101 
+commons: 2 kartus, eilutėse: 688 709 
+compete: 3 kartus, eilutėse: 40 74 152 
+competed: 2 kartus, eilutėse: 42 81 
+competing: 2 kartus, eilutėse: 150 181 
+competition: 20 kartus, eilutėse: 21 38 40 44 53 57 59 61 68 93 119 137 223 412 583 620 
+competitions: 6 kartus, eilutėse: 29 50 74 545 621 707 
+concacaf: 3 kartus, eilutėse: 93 199 417 
+confederation: 15 kartus, eilutėse: 93 115 152 189 193 194 409 414 416 417 548 
+confederations: 13 kartus, eilutėse: 65 91 106 115 144 146 189 408 412 544 606 
+confirmed: 2 kartus, eilutėse: 95 115 
+congress: 3 kartus, eilutėse: 66 106 181 
+conmebol: 6 kartus, eilutėse: 93 106 197 412 417 550 
+consecutive: 5 kartus, eilutėse: 183 369 414 441 
+considered: 2 kartus, eilutėse: 59 362 
+considering: 2 kartus, eilutėse: 156 174 
+contains: 2 kartus, eilutėse: 131 152 
+contest: 2 kartus, eilutėse: 40 59 
+contested: 4 kartus, eilutėse: 61 115 170 412 
+continental: 5 kartus, eilutėse: 106 144 189 414 
+continents: 2 kartus, eilutėse: 181 412 
+continue: 2 kartus, eilutėse: 86 189 
+controversy: 2 kartus, eilutėse: 183 189 
+corruption: 6 kartus, eilutėse: 97 98 99 591 597 
+could: 3 kartus, eilutėse: 91 362 588 
+council: 3 kartus, eilutėse: 187 561 607 
+countries: 10 kartus, eilutėse: 46 79 88 129 181 189 217 372 552 
+country: 14 kartus, eilutėse: 46 66 68 115 187 189 411 443 470 
+course: 2 kartus, eilutėse: 40 150 
+crisis: 2 kartus, eilutėse: 592 598 
+cristiano: 3 kartus, eilutėse: 434 435 666 
+criteria: 3 kartus, eilutėse: 152 160 169 
+croatia: 6 kartus, eilutėse: 318 344 351 390 523 530 
+cuba: 2 kartus, eilutėse: 74 81 
+cubillas: 2 kartus, eilutėse: 467 515 
+cumulative: 2 kartus, eilutėse: 217 551 
+cup: 244 kartus, eilutėse: 9 21 22 29 33 38 40 42 44 46 49 59 66 71 72 74 78 79 85 88 91 93 95 101 105 106 110 111 115 117 119 122 127 129 131 133 135 143 144 146 149 172 174 177 180 181 183 186 187 191 209 216 217 222 223 225 228 362 367 369 374 409 411 412 414 428 429 430 432 435 437 440 441 443 445 448 483 484 488 498 501 536 537 538 539 540 541 542 543 544 551 552 553 554 555 561 562 568 569 570 572 576 577 579 586 588 591 595 599 600 601 602 603 604 606 607 608 609 610 611 612 614 615 616 618 619 620 621 622 623 624 626 627 628 629 630 633 634 635 636 637 639 640 641 642 643 645 648 650 651 652 653 655 656 657 658 663 667 668 672 674 675 676 679 681 682 683 685 688 690 692 
+cups: 22 kartus, eilutėse: 46 63 76 79 101 152 181 183 187 189 223 414 430 435 443 445 453 571 593 703 
+cupwinning: 3 kartus, eilutėse: 135 441 443 
+current: 3 kartus, eilutėse: 30 35 126 
+currently: 3 kartus, eilutėse: 494 495 497 
+czech: 3 kartus, eilutėse: 388 547 
+czechoslovakia: 6 kartus, eilutėse: 244 271 405 503 547 623 
+dark: 2 kartus, eilutėse: 99 180 
+data: 2 kartus, eilutėse: 101 594 
+date: 3 kartus, eilutėse: 369 412 443 
+day: 3 kartus, eilutėse: 101 103 596 
+days: 2 kartus, eilutėse: 53 101 
+de: 28 kartus, eilutėse: 38 78 362 550 559 564 568 572 574 575 583 603 605 606 610 612 613 620 621 622 623 626 638 649 656 657 658 664 
+december: 51 kartus, eilutėse: 99 103 553 557 577 590 591 592 596 597 598 603 605 606 614 617 618 619 636 637 641 642 643 644 645 646 647 656 657 663 665 667 669 670 671 673 674 708 
+decided: 3 kartus, eilutėse: 66 137 217 
+decision: 3 kartus, eilutėse: 181 187 
+defeated: 3 kartus, eilutėse: 72 81 
+defeating: 2 kartus, eilutėse: 38 79 
+defending: 3 kartus, eilutėse: 146 
+department: 2 kartus, eilutėse: 99 103 
+deschamps: 3 kartus, eilutėse: 443 675 
+designed: 3 kartus, eilutėse: 126 129 223 
+determined: 4 kartus, eilutėse: 156 160 169 498 
+did: 2 kartus, eilutėse: 189 441 
+didier: 2 kartus, eilutėse: 443 675 
+diego: 3 kartus, eilutėse: 488 519 528 
+difference: 2 kartus, eilutėse: 158 162 
+different: 2 kartus, eilutėse: 59 152 
+direct: 2 kartus, eilutėse: 167 168 
+djalma: 2 kartus, eilutėse: 435 668 
+dont: 3 kartus, eilutėse: 93 
+draw: 5 kartus, eilutėse: 152 154 156 217 623 
+drawn: 2 kartus, eilutėse: 152 
+dress: 2 kartus, eilutėse: 115 119 
+due: 8 kartus, eilutėse: 38 66 74 101 252 441 623 
+during: 10 kartus, eilutėse: 85 411 437 494 495 497 498 548 624 650 
+each: 33 kartus, eilutėse: 42 59 81 93 113 115 119 131 144 152 154 156 170 172 191 223 367 445 484 495 
+earlier: 3 kartus, eilutėse: 592 598 624 
+early: 4 kartus, eilutėse: 53 74 146 181 
+edit: 2 kartus, eilutėse: 689 706 
+edition: 4 kartus, eilutėse: 91 115 135 
+eight: 7 kartus, eilutėse: 42 93 152 210 367 
+encyclopedia: 2 kartus, eilutėse: 3 20 
+end: 3 kartus, eilutėse: 99 135 484 
+england: 27 kartus, eilutėse: 42 51 57 59 79 196 210 274 275 308 346 384 466 478 514 519 520 523 530 531 556 636 
+entered: 3 kartus, eilutėse: 88 146 
+entire: 2 kartus, eilutėse: 59 217 
+enzo: 2 kartus, eilutėse: 519 531 
+especially: 2 kartus, eilutėse: 68 225 
+espn: 6 kartus, eilutėse: 614 619 671 674 679 680 
+espnsoccernetcom: 3 kartus, eilutėse: 614 619 674 
+estimated: 4 kartus, eilutėse: 44 217 551 
+europe: 13 kartus, eilutėse: 68 74 81 86 144 181 183 196 412 414 
+european: 13 kartus, eilutėse: 61 68 81 86 91 152 181 412 414 550 623 
+event: 12 kartus, eilutėse: 44 46 57 59 61 187 217 551 552 554 
+events: 4 kartus, eilutėse: 42 51 141 707 
+ever: 3 kartus, eilutėse: 191 412 443 
+every: 5 kartus, eilutėse: 38 42 113 369 672 
+example: 4 kartus, eilutėse: 146 181 623 624 
+except: 4 kartus, eilutėse: 74 81 113 189 
+expand: 3 kartus, eilutėse: 40 93 588 
+expansion: 4 kartus, eilutėse: 83 90 115 174 
+experience: 2 kartus, eilutėse: 217 225 
+extra: 2 kartus, eilutėse: 170 230 
+fa: 2 kartus, eilutėse: 57 59 
+fair: 4 kartus, eilutėse: 164 493 501 
+fans: 3 kartus, eilutėse: 494 496 497 
+far: 5 kartus, eilutėse: 86 181 212 414 574 
+fdration: 24 kartus, eilutėse: 38 559 564 568 572 574 583 603 605 606 610 612 613 620 621 622 623 626 638 649 656 657 658 664 
+feat: 3 kartus, eilutėse: 57 412 443 
+featured: 2 kartus, eilutėse: 18 59 
+february: 8 kartus, eilutėse: 99 558 605 621 622 624 663 673 
+federal: 2 kartus, eilutėse: 512 520 
+field: 3 kartus, eilutėse: 144 585 653 
+fifa: 203 kartus, eilutėse: 9 21 22 24 29 33 38 49 53 61 65 66 72 78 79 85 88 91 93 95 97 98 99 101 103 106 108 111 115 117 119 122 127 129 131 135 137 143 144 146 149 152 172 174 177 180 181 183 186 187 191 209 219 222 223 225 228 367 374 409 428 429 430 441 448 483 486 492 493 500 501 536 537 538 539 540 541 542 543 544 547 553 555 559 564 566 568 569 570 572 585 589 590 591 592 594 595 596 597 598 603 606 607 608 609 611 612 613 617 618 620 621 622 624 626 627 628 630 645 647 648 649 650 651 652 656 657 658 660 661 662 663 681 682 683 688 692 695 707 
+fifacom: 30 kartus, eilutėse: 559 564 568 572 574 583 603 605 606 607 608 610 611 612 613 620 621 622 623 626 638 647 649 654 656 657 658 664 681 682 
+fifas: 7 kartus, eilutėse: 61 79 101 181 187 588 602 
+final: 27 kartus, eilutėse: 42 44 71 72 135 144 146 148 150 156 170 180 189 217 232 362 412 441 445 484 498 570 621 623 675 
+finalists: 2 kartus, eilutėse: 86 623 
+finally: 3 kartus, eilutėse: 91 129 616 
+finals: 9 kartus, eilutėse: 228 369 445 536 586 623 635 658 
+finished: 2 kartus, eilutėse: 133 210 
+finishing: 2 kartus, eilutėse: 86 
+first: 46 kartus, eilutėse: 46 51 59 61 71 72 79 81 106 111 115 126 127 146 181 183 187 191 210 212 217 223 225 369 411 414 434 435 489 490 491 492 493 495 497 561 568 617 
+five: 11 kartus, eilutėse: 42 99 369 414 432 434 435 441 486 680 
+flrin: 2 kartus, eilutėse: 508 513 
+followed: 4 kartus, eilutėse: 44 150 170 217 
+following: 2 kartus, eilutėse: 79 93 
+fontaine: 3 kartus, eilutėse: 437 458 507 
+football: 82 kartus, eilutėse: 21 38 44 51 53 57 59 61 65 66 72 79 91 93 106 111 113 117 181 187 533 545 548 551 556 559 560 563 564 565 566 568 572 573 574 583 603 605 606 608 610 612 613 620 621 622 623 626 638 649 650 656 657 658 659 664 678 697 699 701 707 
+for: 88 kartus, eilutėse: 21 40 51 53 57 61 68 74 88 91 93 95 99 101 111 115 117 119 129 144 146 149 154 156 174 181 187 189 217 223 225 369 435 437 484 488 489 490 491 492 493 495 497 551 563 585 586 587 593 607 608 609 623 624 642 645 651 673 675 707 
+force: 2 kartus, eilutėse: 66 608 
+form: 2 kartus, eilutėse: 172 187 
+format: 7 kartus, eilutėse: 139 141 149 150 172 629 
+formats: 3 kartus, eilutėse: 146 149 621 
+formerly: 4 kartus, eilutėse: 490 491 492 495 
+foundation: 3 kartus, eilutėse: 565 709 711 
+founded: 2 kartus, eilutėse: 25 53 
+four: 19 kartus, eilutėse: 38 42 68 152 154 156 172 181 223 362 367 373 375 414 441 453 567 602 
+fourth: 6 kartus, eilutėse: 86 212 234 369 376 
+france: 38 kartus, eilutėse: 38 42 68 72 181 196 210 247 267 298 302 315 316 329 343 350 382 414 458 460 475 504 507 518 523 524 526 529 530 531 632 644 675 
+frances: 2 kartus, eilutėse: 437 443 
+franz: 5 kartus, eilutėse: 435 441 443 514 674 
+fraud: 3 kartus, eilutėse: 99 591 
+free: 2 kartus, eilutėse: 3 20 
+from: 165 kartus, eilutėse: 20 28 59 68 72 79 81 86 91 101 124 127 129 131 146 152 154 172 187 189 191 217 219 223 412 414 441 486 490 491 492 495 500 553 555 556 557 558 559 561 562 563 564 565 566 567 568 569 570 571 572 573 574 575 576 577 579 583 584 585 586 587 589 590 591 592 593 594 595 596 597 598 599 600 601 602 603 605 606 607 608 610 611 612 613 614 615 616 617 618 619 620 621 622 623 624 626 627 628 629 631 632 633 634 635 636 637 638 640 642 643 645 646 647 648 649 650 651 652 653 654 655 656 657 658 664 665 666 667 668 669 670 671 672 673 674 675 676 677 678 679 680 681 682 683 
+futsal: 3 kartus, eilutėse: 117 543 
+future: 2 kartus, eilutėse: 183 187 
+game: 3 kartus, eilutėse: 59 78 454 
+games: 15 kartus, eilutėse: 21 46 51 59 99 113 191 225 363 554 558 573 
+gary: 3 kartus, eilutėse: 466 519 586 
+gazzaniga: 3 kartus, eilutėse: 126 129 131 
+general: 2 kartus, eilutėse: 101 498 
+gerd: 3 kartus, eilutėse: 437 457 515 
+germany: 61 kartus, eilutėse: 42 59 74 81 196 210 245 260 268 276 282 284 285 296 301 305 323 326 330 335 338 369 379 404 414 437 441 445 455 457 463 464 468 473 514 515 516 525 526 528 529 551 623 624 641 663 672 679 680 
+germanys: 7 kartus, eilutėse: 189 435 437 441 443 
+gianni: 2 kartus, eilutėse: 95 588 
+give: 2 kartus, eilutėse: 46 93 
+given: 3 kartus, eilutėse: 141 181 499 
+glanville: 5 kartus, eilutėse: 578 580 581 582 685 
+global: 4 kartus, eilutėse: 38 44 217 553 
+glove: 3 kartus, eilutėse: 491 501 
+goal: 9 kartus, eilutėse: 72 158 162 497 571 670 672 
+goals: 13 kartus, eilutėse: 159 163 437 445 453 454 471 501 
+goalscorer: 2 kartus, eilutėse: 437 490 
+goalscorers: 2 kartus, eilutėse: 447 448 
+gold: 5 kartus, eilutėse: 57 129 133 135 367 
+golden: 11 kartus, eilutėse: 488 489 490 491 501 
+governing: 3 kartus, eilutėse: 38 57 219 
+great: 3 kartus, eilutėse: 56 57 68 
+greatest: 5 kartus, eilutėse: 158 159 161 162 163 
+green: 3 kartus, eilutėse: 180 
+group: 25 kartus, eilutėse: 40 150 152 154 156 158 159 164 170 172 187 362 486 500 623 625 628 
+groups: 7 kartus, eilutėse: 152 172 217 629 
+grzegorz: 2 kartus, eilutėse: 469 516 
+guardian: 5 kartus, eilutėse: 563 588 636 637 655 
+had: 8 kartus, eilutėse: 79 99 103 146 150 623 
+has: 25 kartus, eilutėse: 38 42 51 113 117 127 141 150 191 223 225 369 412 432 435 441 445 624 688 
+have: 34 kartus, eilutėse: 42 46 86 93 95 117 144 152 154 187 210 212 223 367 369 412 414 430 441 445 642 
+having: 3 kartus, eilutėse: 53 86 443 
+he: 9 kartus, eilutėse: 93 99 101 437 441 666 
+head: 5 kartus, eilutėse: 443 
+headquarters: 2 kartus, eilutėse: 222 594 
+headtohead: 3 kartus, eilutėse: 161 162 163 
+held: 17 kartus, eilutėse: 38 42 51 79 111 115 119 144 181 183 191 252 
+his: 6 kartus, eilutėse: 95 99 437 587 616 666 
+history: 14 kartus, eilutėse: 15 48 49 53 72 149 559 560 564 568 620 623 645 666 
+hold: 2 kartus, eilutėse: 181 
+home: 7 kartus, eilutėse: 51 210 557 641 642 
+host: 27 kartus, eilutėse: 40 46 66 74 79 115 146 150 183 186 187 189 191 209 210 217 640 645 
+hosted: 8 kartus, eilutėse: 46 183 189 194 414 
+hosting: 3 kartus, eilutėse: 110 187 212 
+hosts: 17 kartus, eilutėse: 135 152 176 177 180 183 187 189 194 212 232 363 403 639 642 
+hotel: 2 kartus, eilutėse: 103 597 
+how: 2 kartus, eilutėse: 576 642 
+however: 6 kartus, eilutėse: 51 127 156 189 367 548 
+hungary: 8 kartus, eilutėse: 249 261 387 462 481 506 508 513 
+i: 2 kartus, eilutėse: 91 101 
+idea: 2 kartus, eilutėse: 106 601 
+if: 4 kartus, eilutėse: 93 160 169 170 
+ii: 6 kartus, eilutėse: 63 74 76 252 576 
+in: 227 kartus, eilutėse: 7 38 40 42 44 46 51 53 56 57 59 61 66 68 71 72 74 78 79 81 85 86 91 95 99 101 103 106 110 111 113 115 119 126 127 129 131 135 144 146 149 150 152 154 156 158 159 161 162 163 164 170 172 174 181 183 187 189 191 209 210 212 216 217 219 222 225 361 362 367 369 374 411 412 414 429 430 434 435 437 441 443 445 450 484 489 490 491 492 493 495 497 548 550 551 552 554 575 576 589 609 623 624 638 645 653 667 707 
+inaugural: 4 kartus, eilutėse: 38 42 51 66 
+inc: 2 kartus, eilutėse: 591 709 
+included: 2 kartus, eilutėse: 51 113 
+includes: 4 kartus, eilutėse: 404 405 406 407 
+including: 3 kartus, eilutėse: 119 152 191 
+individual: 2 kartus, eilutėse: 59 449 
+infantino: 2 kartus, eilutėse: 95 588 
+intercontinental: 3 kartus, eilutėse: 61 74 146 
+international: 14 kartus, eilutėse: 26 38 50 51 53 65 66 117 673 699 707 
+internationale: 24 kartus, eilutėse: 38 559 564 568 572 574 583 603 605 606 610 612 613 620 621 622 623 626 638 649 656 657 658 664 
+into: 2 kartus, eilutėse: 81 217 
+invited: 2 kartus, eilutėse: 59 68 
+ioc: 2 kartus, eilutėse: 72 
+ireland: 3 kartus, eilutėse: 51 79 623 
+is: 47 kartus, eilutėse: 21 38 40 42 44 59 61 93 106 111 113 115 119 129 133 137 141 154 156 170 187 189 217 362 414 434 437 440 443 494 551 552 554 642 665 709 
+isbn: 2 kartus, eilutėse: 560 685 
+it: 10 kartus, eilutėse: 51 53 91 115 127 170 174 594 652 
+italian: 2 kartus, eilutėse: 126 129 
+italy: 35 kartus, eilutėse: 42 59 196 210 242 243 248 281 293 295 304 307 312 327 369 380 414 476 503 517 518 520 526 617 623 663 676 
+italys: 2 kartus, eilutėse: 441 443 
+its: 11 kartus, eilutėse: 66 93 101 113 210 223 225 489 490 491 
+james: 2 kartus, eilutėse: 529 584 
+january: 25 kartus, eilutėse: 95 172 548 555 589 590 593 597 599 602 621 627 633 634 648 659 660 661 662 
+japan: 4 kartus, eilutėse: 183 203 216 321 
+john: 3 kartus, eilutėse: 551 571 674 
+jointly: 2 kartus, eilutėse: 46 183 
+jrgen: 2 kartus, eilutėse: 441 463 
+jules: 6 kartus, eilutėse: 65 66 124 127 610 
+july: 41 kartus, eilutėse: 72 553 558 559 564 566 567 568 571 574 575 579 583 603 607 610 612 625 635 639 643 648 650 668 669 671 675 676 677 678 679 680 681 683 
+june: 37 kartus, eilutėse: 101 557 558 565 569 570 572 574 576 593 594 595 606 607 611 615 616 620 626 633 640 643 648 656 664 669 678 681 
+just: 4 kartus, eilutėse: 437 458 507 670 
+justice: 2 kartus, eilutėse: 99 103 
+kahn: 2 kartus, eilutėse: 525 
+keep: 2 kartus, eilutėse: 127 673 
+klose: 5 kartus, eilutėse: 437 441 453 455 526 
+knockout: 4 kartus, eilutėse: 150 154 170 172 
+known: 6 kartus, eilutėse: 127 129 490 491 492 495 
+kocsis: 2 kartus, eilutėse: 462 506 
+korea: 11 kartus, eilutėse: 81 86 135 183 203 212 216 320 325 401 412 
+koreajapan: 2 kartus, eilutėse: 525 
+kylian: 3 kartus, eilutėse: 460 530 531 
+la: 2 kartus, eilutėse: 550 575 
+last: 5 kartus, eilutėse: 115 146 154 362 708 
+lato: 2 kartus, eilutėse: 469 516 
+latter: 2 kartus, eilutėse: 117 624 
+laundering: 2 kartus, eilutėse: 99 
+leaving: 2 kartus, eilutėse: 81 
+level: 3 kartus, eilutėse: 160 169 585 
+light: 3 kartus, eilutėse: 101 180 666 
+lineker: 2 kartus, eilutėse: 466 519 
+links: 2 kartus, eilutėse: 686 693 
+lionel: 6 kartus, eilutėse: 432 435 459 529 531 667 
+lipton: 6 kartus, eilutėse: 59 561 
+list: 7 kartus, eilutėse: 177 228 430 536 545 
+location: 2 kartus, eilutėse: 71 181 
+london: 4 kartus, eilutėse: 57 560 636 637 
+longer: 2 kartus, eilutėse: 115 628 
+losing: 3 kartus, eilutėse: 170 210 361 
+loss: 2 kartus, eilutėse: 154 156 
+machine: 5 kartus, eilutėse: 588 594 604 609 670 
+made: 7 kartus, eilutėse: 99 101 113 129 187 369 441 
+main: 9 kartus, eilutėse: 49 98 122 143 177 428 429 448 483 
+major: 2 kartus, eilutėse: 217 646 
+make: 2 kartus, eilutėse: 68 648 
+managers: 2 kartus, eilutėse: 135 430 
+manuel: 2 kartus, eilutėse: 518 529 
+many: 2 kartus, eilutėse: 113 217 
+map: 2 kartus, eilutėse: 180 372 
+maradona: 2 kartus, eilutėse: 488 519 
+march: 28 kartus, eilutėse: 115 172 174 550 556 559 564 568 576 607 610 612 625 628 629 630 636 638 655 657 658 672 673 
+mascot: 3 kartus, eilutėse: 223 
+match: 23 kartus, eilutėse: 44 51 79 85 110 135 170 210 217 222 223 231 361 437 495 551 556 624 
+matches: 23 kartus, eilutėse: 72 146 154 156 158 159 161 162 163 170 191 217 362 432 435 445 454 552 629 
+matt: 2 kartus, eilutėse: 587 629 
+may: 29 kartus, eilutėse: 66 99 103 106 141 570 577 591 608 622 623 631 632 646 647 652 654 664 672 676 677 680 709 
+mbapp: 3 kartus, eilutėse: 460 530 531 
+medals: 14 kartus, eilutėse: 51 57 135 367 369 441 614 
+media: 3 kartus, eilutėse: 99 101 688 
+meetings: 2 kartus, eilutėse: 59 181 
+member: 3 kartus, eilutėse: 106 548 
+members: 5 kartus, eilutėse: 38 101 135 441 
+mens: 7 kartus, eilutėse: 21 38 111 113 605 707 
+messi: 7 kartus, eilutėse: 432 435 459 529 531 667 
+mexico: 19 kartus, eilutėse: 46 72 81 86 191 201 212 279 299 354 515 519 640 
+michel: 5 kartus, eilutėse: 93 101 522 587 596 
+million: 6 kartus, eilutėse: 99 217 551 552 673 
+minus: 4 kartus, eilutėse: 165 166 167 168 
+miroslav: 5 kartus, eilutėse: 437 441 453 455 526 
+mller: 6 kartus, eilutėse: 437 457 468 515 528 
+money: 2 kartus, eilutėse: 99 
+montenegro: 2 kartus, eilutėse: 406 547 
+montevideo: 2 kartus, eilutėse: 71 72 
+month: 3 kartus, eilutėse: 40 150 555 
+more: 17 kartus, eilutėse: 72 86 93 99 111 152 160 172 217 552 564 586 592 598 
+morocco: 6 kartus, eilutėse: 86 205 352 356 402 412 
+most: 23 kartus, eilutėse: 21 31 44 46 59 81 217 369 430 435 437 441 445 498 551 
+mostwatched: 2 kartus, eilutėse: 552 554 
+multiple: 2 kartus, eilutėse: 183 187 
+n: 3 kartus, eilutėse: 239 255 257 
+named: 6 kartus, eilutėse: 66 435 489 490 491 639 
+nation: 9 kartus, eilutėse: 59 72 79 133 183 210 369 411 645 
+national: 23 kartus, eilutėse: 38 42 57 59 68 91 93 106 150 187 367 374 429 445 471 547 556 673 701 707 
+nations: 28 kartus, eilutėse: 40 51 53 59 61 68 74 81 88 115 146 150 181 191 209 210 212 367 369 412 557 586 599 602 
+netherlands: 8 kartus, eilutėse: 286 291 319 334 340 386 479 522 
+new: 13 kartus, eilutėse: 129 133 172 587 590 597 630 648 665 
+news: 6 kartus, eilutėse: 101 591 592 627 645 675 
+next: 5 kartus, eilutėse: 61 137 181 609 624 
+no: 10 kartus, eilutėse: 51 68 115 152 232 361 556 590 598 673 
+none: 2 kartus, eilutėse: 154 207 
+north: 10 kartus, eilutėse: 68 74 81 86 144 200 412 414 
+not: 15 kartus, eilutėse: 59 93 106 113 117 133 189 252 441 502 
+notes: 2 kartus, eilutėse: 360 546 
+november: 25 kartus, eilutėse: 135 441 556 561 572 613 614 618 619 623 631 632 645 649 650 658 665 666 674 676 682 
+now: 4 kartus, eilutėse: 66 72 187 554 
+number: 8 kartus, eilutėse: 93 111 144 159 161 163 164 583 
+occasions: 4 kartus, eilutėse: 119 187 414 623 
+oceania: 5 kartus, eilutėse: 81 93 144 207 548 
+oceanian: 3 kartus, eilutėse: 146 412 548 
+october: 38 kartus, eilutėse: 91 95 101 561 562 565 566 569 573 584 585 586 587 588 596 600 601 614 626 634 635 637 638 639 
+of: 222 kartus, eilutėse: 38 40 42 44 46 49 51 53 56 59 61 66 68 71 72 74 78 79 81 86 91 93 99 101 103 106 111 115 129 131 135 137 144 146 149 150 152 154 156 159 161 163 164 166 169 170 172 174 177 180 181 183 186 187 189 209 210 217 219 225 228 232 362 367 372 412 414 430 437 441 443 484 492 493 495 496 497 498 500 512 520 536 545 547 548 551 552 554 557 558 559 560 563 564 568 576 579 583 591 601 607 618 620 621 623 624 653 663 671 677 685 709 710 
+ofc: 3 kartus, eilutėse: 206 417 548 
+official: 15 kartus, eilutėse: 51 53 57 66 187 189 222 223 560 651 652 683 689 
+officials: 7 kartus, eilutėse: 99 103 592 597 598 
+often: 2 kartus, eilutėse: 38 362 
+oliver: 2 kartus, eilutėse: 525 
+olympiad: 2 kartus, eilutėse: 558 565 
+olympic: 15 kartus, eilutėse: 51 53 56 57 59 61 66 72 113 554 566 574 605 
+olympics: 9 kartus, eilutėse: 51 57 61 66 72 113 367 
+on: 153 kartus, eilutėse: 66 72 79 93 95 99 101 103 106 119 135 144 152 172 187 210 367 411 414 494 496 548 552 553 554 555 556 557 558 559 561 562 563 564 565 566 567 568 569 570 571 572 573 574 575 576 577 579 583 584 585 586 587 589 590 591 592 593 595 596 597 598 599 600 601 602 603 605 606 607 608 610 611 612 613 614 615 616 617 618 619 620 621 622 623 624 626 627 628 629 631 632 633 634 635 636 637 638 640 641 642 643 645 646 647 648 649 650 651 652 653 654 655 656 657 658 664 665 666 667 668 669 670 671 672 673 674 675 676 677 678 679 680 681 682 683 708 
+one: 14 kartus, eilutėse: 42 115 146 152 154 160 183 210 362 367 412 494 499 555 
+oneoff: 2 kartus, eilutėse: 170 174 
+online: 2 kartus, eilutėse: 556 589 
+only: 28 kartus, eilutėse: 42 57 59 74 81 133 135 181 189 210 362 369 412 414 434 435 440 441 443 
+onward: 2 kartus, eilutėse: 146 191 
+onwards: 3 kartus, eilutėse: 28 146 500 
+opening: 2 kartus, eilutėse: 78 363 
+or: 12 kartus, eilutėse: 86 127 141 146 152 156 170 183 187 223 500 
+order: 2 kartus, eilutėse: 101 587 
+origin: 2 kartus, eilutėse: 569 572 
+original: 113 kartus, eilutėse: 133 553 555 556 557 558 559 561 562 563 564 565 566 567 568 569 570 571 572 573 574 575 576 577 579 583 584 585 586 587 589 590 591 592 593 595 596 597 598 599 600 601 602 603 605 606 607 608 610 611 612 613 614 615 616 617 618 619 620 621 622 623 624 626 627 628 629 631 632 633 634 635 636 637 638 640 642 643 645 646 647 648 649 650 651 652 653 654 655 656 657 658 664 665 666 667 668 669 670 671 672 673 674 675 676 677 678 679 680 681 682 683 
+other: 17 kartus, eilutėse: 42 51 101 108 113 152 154 170 212 223 362 441 445 484 499 
+out: 8 kartus, eilutėse: 72 79 81 131 414 587 601 
+outcomes: 3 kartus, eilutėse: 156 
+outside: 6 kartus, eilutėse: 53 66 81 183 412 414 
+over: 9 kartus, eilutėse: 40 72 99 146 150 189 643 
+overall: 2 kartus, eilutėse: 361 435 
+owen: 2 kartus, eilutėse: 523 636 
+own: 3 kartus, eilutėse: 66 210 223 
+p: 10 kartus, eilutėse: 231 311 328 349 560 580 581 582 585 626 
+page: 5 kartus, eilutėse: 19 551 552 554 708 
+panini: 2 kartus, eilutėse: 225 655 
+panja: 2 kartus, eilutėse: 630 648 
+paolo: 2 kartus, eilutėse: 518 
+part: 4 kartus, eilutėse: 68 86 225 574 
+particularly: 2 kartus, eilutėse: 99 
+partly: 3 kartus, eilutėse: 79 189 
+pdf: 24 kartus, eilutėse: 553 569 572 585 605 620 621 622 623 626 658 682 
+pel: 4 kartus, eilutėse: 440 441 461 507 
+penalty: 3 kartus, eilutėse: 170 231 643 
+people: 4 kartus, eilutėse: 44 93 99 443 
+per: 2 kartus, eilutėse: 454 551 
+performances: 4 kartus, eilutėse: 146 152 208 408 
+performed: 3 kartus, eilutėse: 223 652 
+permanently: 2 kartus, eilutėse: 127 133 
+peru: 4 kartus, eilutėse: 467 515 624 
+phase: 3 kartus, eilutėse: 40 
+place: 17 kartus, eilutėse: 40 51 72 86 93 110 115 191 212 232 234 361 376 
+places: 4 kartus, eilutėse: 144 146 156 623 
+plan: 4 kartus, eilutėse: 106 587 628 
+planned: 2 kartus, eilutėse: 57 180 
+platini: 6 kartus, eilutėse: 93 101 587 596 
+play: 8 kartus, eilutėse: 79 146 164 170 441 493 501 
+played: 12 kartus, eilutėse: 42 51 115 154 367 369 432 435 445 624 
+player: 15 kartus, eilutėse: 434 435 440 441 443 454 488 489 492 495 501 
+players: 15 kartus, eilutėse: 57 72 113 135 430 435 441 450 484 500 
+playing: 5 kartus, eilutėse: 191 210 435 585 
+playoff: 2 kartus, eilutėse: 146 232 
+plays: 2 kartus, eilutėse: 154 170 
+points: 10 kartus, eilutėse: 154 156 161 164 166 167 168 
+poland: 6 kartus, eilutėse: 287 297 391 469 516 
+policy: 3 kartus, eilutėse: 189 709 
+population: 2 kartus, eilutėse: 44 217 
+portal: 3 kartus, eilutėse: 533 534 535 
+portugal: 6 kartus, eilutėse: 196 277 331 357 393 514 
+position: 2 kartus, eilutėse: 91 99 
+possible: 4 kartus, eilutėse: 156 
+preceding: 2 kartus, eilutėse: 40 189 
+preliminary: 2 kartus, eilutėse: 583 620 
+presented: 3 kartus, eilutėse: 129 484 617 
+presidency: 3 kartus, eilutėse: 91 93 101 
+president: 6 kartus, eilutėse: 65 66 93 95 99 127 
+press: 2 kartus, eilutėse: 560 596 
+prestigious: 3 kartus, eilutėse: 44 59 72 
+previous: 5 kartus, eilutėse: 50 79 146 149 624 
+privacy: 2 kartus, eilutėse: 709 710 
+process: 7 kartus, eilutėse: 101 119 146 178 189 595 
+produced: 2 kartus, eilutėse: 187 223 
+professional: 3 kartus, eilutėse: 59 61 
+promote: 2 kartus, eilutėse: 65 101 
+proposed: 2 kartus, eilutėse: 106 117 
+qatar: 12 kartus, eilutėse: 46 187 203 212 347 531 555 637 666 667 
+qualification: 9 kartus, eilutėse: 40 88 142 143 146 548 
+qualify: 4 kartus, eilutėse: 40 88 146 
+qualifying: 7 kartus, eilutėse: 81 144 146 172 548 618 619 
+quarterfinalists: 9 kartus, eilutėse: 81 86 
+quarterfinals: 8 kartus, eilutėse: 86 170 191 212 445 643 
+quote: 3 kartus, eilutėse: 551 552 554 
+rank: 3 kartus, eilutėse: 154 454 471 
+ranking: 3 kartus, eilutėse: 156 160 169 
+rather: 2 kartus, eilutėse: 57 133 
+rd: 2 kartus, eilutėse: 30 424 
+reach: 2 kartus, eilutėse: 411 643 
+reached: 4 kartus, eilutėse: 86 210 412 548 
+reaching: 2 kartus, eilutėse: 373 375 
+reason: 2 kartus, eilutėse: 61 141 
+receive: 3 kartus, eilutėse: 131 135 146 
+received: 3 kartus, eilutėse: 154 164 488 
+receives: 2 kartus, eilutėse: 187 
+recent: 4 kartus, eilutėse: 21 141 152 441 
+record: 10 kartus, eilutėse: 88 432 435 437 453 493 583 645 667 
+records: 6 kartus, eilutėse: 361 374 427 428 537 651 
+red: 4 kartus, eilutėse: 164 166 167 168 
+regarded: 2 kartus, eilutėse: 44 57 
+region: 2 kartus, eilutėse: 26 91 
+regulations: 2 kartus, eilutėse: 605 626 
+rehearsal: 2 kartus, eilutėse: 115 119 
+related: 3 kartus, eilutėse: 29 688 693 
+remain: 2 kartus, eilutėse: 160 169 
+repeated: 2 kartus, eilutėse: 57 443 
+report: 3 kartus, eilutėse: 187 647 682 
+reported: 2 kartus, eilutėse: 174 500 
+represented: 2 kartus, eilutėse: 57 59 
+representing: 7 kartus, eilutėse: 367 404 405 406 407 548 
+republic: 6 kartus, eilutėse: 388 512 520 547 623 
+requirements: 2 kartus, eilutėse: 187 
+respectively: 2 kartus, eilutėse: 72 414 
+result: 2 kartus, eilutėse: 166 624 
+results: 9 kartus, eilutėse: 209 212 227 372 404 405 406 407 409 
+retrieved: 109 kartus, eilutėse: 550 553 555 556 557 558 559 561 562 563 564 565 566 568 569 570 571 572 573 574 575 576 577 583 584 585 586 587 590 591 594 595 596 597 598 599 600 601 602 603 604 605 606 607 608 609 610 612 613 614 617 618 619 621 622 623 625 626 627 628 629 631 632 633 634 635 636 637 638 639 640 641 642 643 644 645 646 648 649 650 651 653 654 655 656 657 658 659 660 661 662 663 664 665 666 667 668 669 670 671 673 674 675 676 678 679 680 681 682 
+retroactively: 3 kartus, eilutėse: 51 135 441 
+return: 2 kartus, eilutėse: 79 557 
+returned: 2 kartus, eilutėse: 59 72 
+reuters: 4 kartus, eilutėse: 601 602 639 668 
+revenue: 2 kartus, eilutėse: 217 219 
+right: 3 kartus, eilutėse: 137 146 640 
+rimet: 7 kartus, eilutėse: 65 66 68 124 127 610 
+ronaldo: 8 kartus, eilutėse: 434 435 437 456 523 525 666 
+rossi: 2 kartus, eilutėse: 518 
+rotation: 3 kartus, eilutėse: 189 638 
+round: 11 kartus, eilutėse: 81 154 170 172 210 212 412 493 548 
+roundrobin: 2 kartus, eilutėse: 154 362 
+rsssf: 2 kartus, eilutėse: 558 690 
+runnersup: 6 kartus, eilutėse: 135 172 210 212 234 376 
+russia: 15 kartus, eilutėse: 187 196 212 342 399 521 530 547 553 626 636 642 643 652 
+russian: 2 kartus, eilutėse: 186 659 
+said: 2 kartus, eilutėse: 93 
+salvatore: 2 kartus, eilutėse: 520 
+same: 7 kartus, eilutėse: 101 103 154 187 414 
+santos: 2 kartus, eilutėse: 435 668 
+saudi: 3 kartus, eilutėse: 106 203 359 
+scheduled: 3 kartus, eilutėse: 40 154 
+schillaci: 2 kartus, eilutėse: 520 
+score: 5 kartus, eilutėse: 234 434 435 624 
+scored: 9 kartus, eilutėse: 72 159 163 437 445 453 471 497 
+scorer: 2 kartus, eilutėse: 437 571 
+scotland: 6 kartus, eilutėse: 51 79 81 577 623 
+second: 11 kartus, eilutėse: 38 144 156 166 170 181 210 412 493 548 
+see: 12 kartus, eilutėse: 21 91 149 209 228 374 409 430 532 
+seeded: 3 kartus, eilutėse: 152 622 
+selected: 2 kartus, eilutėse: 68 152 
+semifinal: 3 kartus, eilutėse: 210 437 445 
+semifinalists: 3 kartus, eilutėse: 81 170 361 
+semifinals: 4 kartus, eilutėse: 170 411 412 445 
+send: 3 kartus, eilutėse: 59 68 
+sepp: 7 kartus, eilutėse: 91 99 101 441 585 586 596 
+september: 17 kartus, eilutėse: 565 576 600 601 604 608 609 617 624 636 637 654 655 668 
+serbia: 3 kartus, eilutėse: 398 406 547 
+serving: 2 kartus, eilutėse: 119 212 
+set: 2 kartus, eilutėse: 127 648 
+seven: 5 kartus, eilutėse: 68 103 129 187 441 
+several: 2 kartus, eilutėse: 86 623 
+shakira: 2 kartus, eilutėse: 223 651 
+shared: 2 kartus, eilutėse: 93 191 
+shootout: 2 kartus, eilutėse: 231 643 
+side: 2 kartus, eilutėse: 59 131 
+sides: 2 kartus, eilutėse: 59 68 
+silvio: 2 kartus, eilutėse: 126 129 
+since: 19 kartus, eilutėse: 38 42 86 99 113 131 137 144 150 152 154 183 222 223 225 624 658 
+single: 4 kartus, eilutėse: 119 414 437 623 
+sir: 3 kartus, eilutėse: 59 561 
+six: 7 kartus, eilutėse: 115 144 154 156 187 210 435 
+sky: 2 kartus, eilutėse: 627 642 
+smith: 2 kartus, eilutėse: 223 642 
+sndor: 2 kartus, eilutėse: 462 506 
+so: 7 kartus, eilutėse: 86 93 189 212 414 574 
+soccer: 6 kartus, eilutėse: 85 117 542 554 625 
+socialist: 2 kartus, eilutėse: 512 520 
+soil: 4 kartus, eilutėse: 210 641 
+solid: 2 kartus, eilutėse: 129 133 
+song: 3 kartus, eilutėse: 223 651 652 
+south: 42 kartus, eilutėse: 68 74 81 85 86 91 135 144 181 183 189 198 203 205 212 216 320 325 332 401 411 412 525 528 601 602 644 
+soviet: 4 kartus, eilutėse: 278 407 511 547 
+spain: 21 kartus, eilutėse: 42 196 210 258 294 333 385 414 477 518 527 528 530 624 643 
+spanish: 2 kartus, eilutėse: 550 575 
+spectators: 2 kartus, eilutėse: 72 552 
+spiegel: 2 kartus, eilutėse: 589 
+sponsor: 4 kartus, eilutėse: 217 489 490 491 
+sport: 16 kartus, eilutėse: 51 57 219 595 598 615 631 632 634 635 640 643 646 653 669 670 
+sporting: 10 kartus, eilutėse: 44 91 217 551 552 554 645 675 707 
+sports: 11 kartus, eilutėse: 38 99 113 534 552 573 596 609 627 642 707 
+squads: 2 kartus, eilutėse: 135 441 
+st: 3 kartus, eilutėse: 106 426 571 
+stage: 14 kartus, eilutėse: 40 66 150 152 154 164 170 172 362 624 625 633 634 
+stars: 3 kartus, eilutėse: 61 367 
+start: 6 kartus, eilutėse: 51 61 68 101 146 492 
+starting: 2 kartus, eilutėse: 40 189 
+stated: 2 kartus, eilutėse: 95 101 
+states: 14 kartus, eilutėse: 46 72 81 191 201 238 309 355 395 412 521 525 
+statistics: 6 kartus, eilutėse: 374 427 428 537 565 625 
+status: 3 kartus, eilutėse: 51 72 91 
+stephen: 2 kartus, eilutėse: 551 627 
+sticker: 2 kartus, eilutėse: 225 655 
+strength: 2 kartus, eilutėse: 144 181 
+study: 2 kartus, eilutėse: 486 500 
+succeeds: 2 kartus, eilutėse: 547 
+success: 2 kartus, eilutėse: 66 86 
+successful: 2 kartus, eilutėse: 212 369 
+such: 7 kartus, eilutėse: 59 68 106 117 156 217 223 
+summary: 2 kartus, eilutėse: 193 553 
+summer: 9 kartus, eilutėse: 51 57 61 72 113 367 573 
+sunderland: 2 kartus, eilutėse: 59 
+surrounding: 2 kartus, eilutėse: 101 189 
+sweden: 10 kartus, eilutėse: 196 212 251 257 264 266 313 389 507 
+swiss: 3 kartus, eilutėse: 101 594 
+switzerland: 7 kartus, eilutėse: 53 59 196 212 259 506 
+system: 2 kartus, eilutėse: 187 591 
+table: 2 kartus, eilutėse: 156 678 
+take: 2 kartus, eilutėse: 86 191 
+takes: 3 kartus, eilutėse: 40 559 633 
+tariq: 2 kartus, eilutėse: 630 648 
+team: 31 kartus, eilutėse: 42 56 57 59 68 74 95 113 127 146 152 154 160 172 369 374 376 414 429 471 484 493 498 500 547 556 627 683 
+teams: 87 kartus, eilutėse: 21 27 38 40 42 59 61 68 74 79 81 83 86 88 90 93 95 135 144 150 152 154 156 161 162 163 169 170 172 174 191 217 233 362 367 373 375 412 414 416 418 435 445 484 500 547 583 588 589 622 623 624 630 701 
+technical: 3 kartus, eilutėse: 486 500 682 
+tefilo: 2 kartus, eilutėse: 467 515 
+television: 3 kartus, eilutėse: 551 552 554 
+termed: 2 kartus, eilutėse: 495 497 
+terms: 2 kartus, eilutėse: 709 
+th: 2 kartus, eilutėse: 51 423 
+than: 11 kartus, eilutėse: 57 99 111 133 152 160 484 552 
+that: 24 kartus, eilutėse: 56 59 91 93 99 101 111 115 135 152 154 174 181 187 189 441 493 547 624 
+the: 800 kartus, eilutėse: 20 21 35 38 40 42 44 46 49 51 53 56 57 59 61 65 66 68 71 72 74 78 79 81 85 86 88 91 93 95 99 101 103 106 111 113 115 117 119 124 126 127 129 131 133 135 137 141 144 146 149 150 152 154 156 160 164 169 170 172 174 181 183 186 187 189 191 209 210 212 216 217 219 222 223 225 361 362 367 369 373 374 375 407 411 412 414 429 430 434 435 437 440 441 443 445 484 486 488 489 490 491 492 493 494 495 496 497 498 500 547 548 551 552 553 554 555 556 557 558 559 560 561 562 563 564 565 566 567 568 569 570 571 572 573 574 575 576 577 579 583 584 585 586 587 588 589 590 591 592 593 594 595 596 597 598 599 600 601 602 603 604 605 606 607 608 609 610 611 612 613 614 615 616 617 618 619 620 621 622 623 624 625 626 627 628 629 630 631 632 633 634 635 636 637 638 640 642 643 645 646 647 648 649 650 651 652 653 654 655 656 657 658 664 665 666 667 668 669 670 671 672 673 674 675 676 677 678 679 680 681 682 683 685 690 709 
+their: 24 kartus, eilutėse: 38 51 59 66 72 101 144 160 169 210 212 217 361 367 411 414 484 
+them: 2 kartus, eilutėse: 127 181 
+then: 3 kartus, eilutėse: 86 225 
+there: 10 kartus, eilutėse: 150 156 187 361 486 494 496 623 642 
+these: 8 kartus, eilutėse: 53 81 86 156 181 217 367 412 
+they: 13 kartus, eilutėse: 57 79 91 93 133 144 367 411 412 443 548 
+third: 10 kartus, eilutėse: 38 127 156 212 232 234 361 369 376 437 
+thirdplace: 4 kartus, eilutėse: 135 170 441 
+this: 17 kartus, eilutėse: 21 61 133 141 146 154 170 187 189 441 624 689 706 708 709 
+thomas: 6 kartus, eilutėse: 59 468 528 561 
+those: 6 kartus, eilutėse: 61 91 161 162 163 189 
+three: 23 kartus, eilutėse: 40 42 46 113 117 119 135 146 154 156 172 181 191 223 363 369 412 435 440 441 623 
+time: 12 kartus, eilutėse: 99 101 119 137 154 170 187 191 230 369 678 
+times: 10 kartus, eilutėse: 194 416 440 587 590 597 628 630 648 665 
+title: 8 kartus, eilutėse: 30 38 40 42 59 210 362 
+titles: 11 kartus, eilutėse: 31 42 210 367 369 376 412 
+to: 171 kartus, eilutėse: 38 40 42 44 46 51 53 59 61 65 66 68 72 74 79 81 83 86 88 90 91 93 99 101 115 124 127 131 133 135 137 141 144 146 152 154 156 170 172 174 181 183 187 189 191 210 212 217 223 252 361 367 369 411 412 414 434 435 440 441 443 484 490 491 492 493 495 552 579 588 617 623 624 630 635 640 648 652 666 667 672 673 688 693 709 
+took: 5 kartus, eilutėse: 51 61 68 72 115 
+top: 17 kartus, eilutėse: 135 154 172 362 373 375 376 419 420 421 422 437 447 448 490 597 679 
+total: 8 kartus, eilutėse: 42 68 99 106 154 377 416 417 
+tournament: 79 kartus, eilutėse: 21 38 40 42 46 51 53 56 59 61 65 66 74 79 81 86 111 113 115 119 127 135 141 144 146 148 150 154 170 172 183 187 189 191 212 217 219 223 361 437 484 494 495 496 497 498 500 552 565 566 570 605 640 
+tournaments: 23 kartus, eilutėse: 36 42 61 66 74 81 86 101 108 117 119 144 146 149 187 189 414 432 434 435 624 
+travel: 3 kartus, eilutėse: 74 181 
+trip: 2 kartus, eilutėse: 68 
+trophy: 23 kartus, eilutėse: 42 59 121 122 124 126 127 129 131 133 135 493 501 561 611 612 613 
+turkey: 3 kartus, eilutėse: 81 324 397 
+turner: 2 kartus, eilutėse: 591 627 
+twice: 3 kartus, eilutėse: 180 445 668 
+two: 37 kartus, eilutėse: 42 61 68 72 79 88 91 93 103 131 146 150 152 154 172 181 189 361 362 367 412 441 443 445 496 567 
+u: 8 kartus, eilutėse: 117 119 539 540 
+uefa: 7 kartus, eilutėse: 93 106 195 412 414 417 
+under: 5 kartus, eilutėse: 99 113 187 492 709 
+union: 5 kartus, eilutėse: 278 407 511 547 659 
+united: 14 kartus, eilutėse: 46 72 81 191 201 238 309 355 395 412 521 525 
+until: 5 kartus, eilutėse: 68 81 133 137 183 
+up: 4 kartus, eilutėse: 127 137 609 652 
+upcoming: 2 kartus, eilutėse: 115 194 
+uruguay: 32 kartus, eilutėse: 42 61 66 68 71 72 79 181 198 210 235 236 255 263 283 336 362 366 367 383 480 502 528 567 570 631 656 
+us: 6 kartus, eilutėse: 99 103 191 592 598 640 
+usa: 4 kartus, eilutėse: 86 590 597 683 
+used: 3 kartus, eilutėse: 149 154 170 
+using: 2 kartus, eilutėse: 152 709 
+usually: 4 kartus, eilutėse: 81 146 152 187 
+victory: 6 kartus, eilutėse: 127 131 189 367 443 673 
+video: 3 kartus, eilutėse: 21 225 
+view: 3 kartus, eilutėse: 14 15 710 
+viewed: 3 kartus, eilutėse: 44 217 551 
+viewers: 3 kartus, eilutėse: 217 551 552 
+viewership: 2 kartus, eilutėse: 44 217 
+vote: 2 kartus, eilutėse: 187 189 
+voted: 2 kartus, eilutėse: 494 496 
+vte: 7 kartus, eilutėse: 691 694 696 698 700 702 704 
+wales: 2 kartus, eilutėse: 51 79 
+war: 9 kartus, eilutėse: 38 63 74 76 79 252 576 
+was: 54 kartus, eilutėse: 44 51 53 57 59 61 72 74 79 81 86 93 106 111 115 127 129 131 146 172 174 181 183 187 189 191 217 223 361 362 499 548 551 670 708 
+watched: 3 kartus, eilutėse: 217 552 
+watching: 2 kartus, eilutėse: 44 411 
+wayback: 4 kartus, eilutėse: 588 594 604 609 
+wear: 2 kartus, eilutėse: 61 137 
+website: 2 kartus, eilutėse: 32 689 
+weekly: 2 kartus, eilutėse: 91 585 
+well: 3 kartus, eilutėse: 44 51 369 
+were: 40 kartus, eilutėse: 53 59 61 68 72 74 81 86 99 101 103 119 135 146 181 183 187 369 437 441 443 548 623 624 
+west: 28 kartus, eilutėse: 59 196 260 268 276 282 284 285 296 301 305 369 404 435 437 441 443 457 514 515 516 562 623 624 641 
+when: 5 kartus, eilutėse: 81 212 411 
+where: 5 kartus, eilutėse: 103 183 187 189 623 
+which: 20 kartus, eilutėse: 40 46 59 74 137 154 170 172 183 187 210 217 223 367 
+while: 9 kartus, eilutėse: 44 101 131 191 210 412 445 
+who: 10 kartus, eilutėse: 38 46 72 79 127 187 210 362 430 441 
+why: 5 kartus, eilutėse: 61 93 642 663 
+widely: 3 kartus, eilutėse: 44 217 551 
+wikidata: 2 kartus, eilutėse: 689 706 
+wikimedia: 3 kartus, eilutėse: 688 709 711 
+wikipedia: 2 kartus, eilutėse: 20 709 
+will: 12 kartus, eilutėse: 46 95 160 169 187 191 223 628 634 
+win: 16 kartus, eilutėse: 72 154 156 210 362 369 414 440 443 636 637 641 643 675 
+winner: 8 kartus, eilutėse: 42 131 137 146 170 668 672 
+winners: 16 kartus, eilutėse: 42 115 133 135 137 146 154 172 441 615 663 
+winning: 4 kartus, eilutėse: 127 133 430 
+wins: 3 kartus, eilutėse: 42 445 640 
+with: 53 kartus, eilutėse: 38 40 42 44 51 59 66 79 81 86 99 101 106 113 115 119 135 152 156 170 172 183 187 191 223 225 367 369 414 435 437 441 493 555 629 645 
+withdrawn: 2 kartus, eilutėse: 79 146 
+within: 5 kartus, eilutėse: 40 144 152 154 
+womens: 18 kartus, eilutėse: 21 29 110 111 113 117 119 603 608 609 
+won: 30 kartus, eilutėse: 38 42 56 57 59 61 72 79 210 230 231 367 369 412 414 441 443 
+work: 2 kartus, eilutėse: 129 584 
+world: 295 kartus, eilutėse: 9 21 22 29 33 38 40 42 44 46 49 51 59 61 63 66 71 72 74 76 78 79 85 88 91 93 95 101 105 106 110 111 115 117 119 122 127 129 131 133 135 143 144 146 149 152 172 174 177 180 181 183 186 187 189 191 209 216 217 222 223 225 228 252 362 367 369 374 409 411 412 414 428 429 430 432 435 437 440 441 443 445 448 453 483 484 488 498 501 535 536 537 538 539 540 541 542 543 551 552 553 554 555 561 562 568 569 570 571 572 576 577 579 586 587 588 591 593 595 599 600 601 602 603 604 607 608 609 611 612 614 615 616 617 618 619 620 621 622 623 624 626 627 628 629 630 633 634 635 636 637 639 640 641 642 643 645 648 650 651 652 653 655 656 657 658 663 667 668 672 674 675 676 678 679 681 682 683 685 688 690 692 697 703 705 707 
+worlds: 2 kartus, eilutėse: 51 61 
+would: 5 kartus, eilutėse: 91 93 99 115 181 
+wwwfifacom: 4 kartus, eilutėse: 659 660 661 662 
+year: 6 kartus, eilutėse: 115 119 131 232 492 620 
+years: 7 kartus, eilutėse: 25 38 40 99 146 187 492 
+yellow: 4 kartus, eilutėse: 164 165 166 168 
+york: 7 kartus, eilutėse: 590 597 630 648 665 
+you: 4 kartus, eilutėse: 93 635 709 
+young: 3 kartus, eilutėse: 492 501 
+yugoslavia: 7 kartus, eilutėse: 68 241 273 406 512 520 
+zagallo: 2 kartus, eilutėse: 443 
+zone: 3 kartus, eilutėse: 146 548 
+zones: 2 kartus, eilutėse: 144 
+zurich: 4 kartus, eilutėse: 103 592 597 598 
+
+Rasti URL adresai:
+CompassCayman.com
+ESPNSoccernet.com
+FIFA.com
+NYTimes.com
+Olympics.com
+fifa.com
+github.com
+www.conmebol.com
+www.fifa.com.
