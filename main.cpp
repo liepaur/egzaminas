@@ -28,7 +28,6 @@ int main() {
     map<string, int> wordCount;
     map<string, set<int>> wordLines;
     set<string> urls;
-
     regex urlRegex(R"((https?:\/\/[^\s]+)|(www\.[^\s]+)|(\b[a-zA-Z0-9-]+\.(lt|com|org|xyz)))");
 
     string line;
